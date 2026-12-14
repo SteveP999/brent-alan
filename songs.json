@@ -18,6 +18,27 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
+    "streaming": {}
+  },
+  {
+    "id": "brent-alan-i-don-t-mind-mirrors",
+    "num": "02",
+    "title": "I Don't Mind Mirrors",
+    "artist": "Brent Alan",
+    "album": "One More Day",
+    "trackNumber": 2,
+    "albumOrder": 2,
+    "albumCover": "images/covers/brent-alan-one-more-day-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": false,
+    "cover": "images/covers/brent-alan-on-weathered-green-bleachers.png",
+    "audio": "https://www.dropbox.com/scl/fi/nd6764hmtcx184kpbtru0/Brent_Alan_I_Dont_Mind_Mirrors_Signature_Mastered.mp3?rlkey=f3wau8szmf6nlxu93r763zkk6&st=4pkei7a1&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/nd6764hmtcx184kpbtru0/Brent_Alan_I_Dont_Mind_Mirrors_Signature_Mastered.mp3?rlkey=f3wau8szmf6nlxu93r763zkk6&st=4pkei7a1&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": false,
+    "explicit": false,
+    "tags": [],
     "streaming": {
       "spotify": "",
       "apple": "",
@@ -26,13 +47,13 @@
   },
   {
     "id": "brent-alan-people-say-i-look-like-you",
-    "num": "02",
+    "num": "03",
     "title": "People Say I Look Like You",
     "artist": "Brent Alan",
     "album": "One More Day",
     "trackNumber": 2,
     "albumOrder": 2,
-    "albumCover": "",
+    "albumCover": "images/covers/brent-alan-one-more-day-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/brent-alan-people-say-i-look-like-you-cover.png",
@@ -43,6 +64,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
